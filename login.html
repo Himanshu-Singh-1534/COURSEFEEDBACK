@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <div class="main-nav flex">
+
+            <a href="index.html" class="logo"><img src="graduation-hat_17780922.png" alt="logo"></a>
+
+            
+        </div>
+    </nav>
+
+    <div class="form-container login-container flex">
+
+        <img src="login-lock.svg" alt="login">
+
+        <!-- Login form: submitting it opens the dashboard page -->
+        <form class="right login-form flex" action="index.html">
+            <h1 class="form-heading">Login</h1>
+
+            <input type="email" placeholder="Email Address" required>
+
+            <input type="password" placeholder="Password" required>
+
+            <label class="form-label">Login as</label>
+
+            <select>
+                <option>Student</option>
+                <option>Instructor</option>
+                <option>Admin</option>
+            </select>
+
+            <button type="submit" class="p-button">Login</button>
+
+            <p class="login-note">Students give feedback. Instructors and admins view the dashboard.</p>
+        </form>
+    </div>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-content container flex">
+            <p>&copy; 2026 Course Feedback Analytics Portal</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>
